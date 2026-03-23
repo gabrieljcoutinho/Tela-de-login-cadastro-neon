@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Access - Cadastro</title>
+    <link rel="stylesheet" href="styleCadastro.css">
+</head>
+<body>
+    <div class="animated-bg"></div>
+    <main class="content-wrapper">
+        <section class="auth-card">
+            <header class="header-section">
+                <span class="subtitle">New Account</span>
+                <h1 class="title">CADASTRO</h1>
+            </header>
+
+            <form>
+                <div class="input-container">
+                    <label class="label">Escolha seu Usuário</label>
+                    <input type="text" class="styled-input" placeholder="Ex: novo_aluno" required>
+                </div>
+
+                <div class="input-container">
+                    <label class="label">Escolha sua Senha</label>
+                    <input type="password" class="styled-input" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="action-button">
+                    <div class="btn-glitch"></div>
+                    <span class="button-text">Finalizar Cadastro</span>
+                </button>
+            </form>
+
+            <div class="footer-link" onclick="window.location.href='login.html'">
+                <p class="footer-text">Já tem uma conta? <span class="back-link">Voltar ao Login</span></p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Access - Login</title>
+    <link rel="stylesheet" href="styleLogin.css">
+</head>
+<body>
+    <div class="main-background"></div>
+    <main class="content-wrapper">
+        <section class="auth-card">
+            <header class="header-section">
+                <span class="subtitle">System Access</span>
+                <h1 class="title">LOGIN</h1>
+            </header>
+
+            <form>
+                <div class="input-container">
+                    <label class="label">Usuário_ID</label>
+                    <input type="text" class="styled-input" placeholder="Digite seu usuário" required>
+                    <div class="input-glow"></div>
+                </div>
+
+                <div class="input-container">
+                    <label class="label">Password_Key</label>
+                    <input type="password" class="styled-input" placeholder="••••••••" required>
+                    <div class="input-glow"></div>
+                </div>
+
+                <button type="submit" class="action-button">
+                    <span class="button-text">Acessar Sistema</span>
+                </button>
+            </form>
+
+            <div class="footer-link" onclick="window.location.href='cadastro.html'">
+                <p class="footer-text">
+                    Não possui acesso? <span class="highlight">CADASTRE-SE</span>
+                </p>
+                <div class="link-underline"></div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
